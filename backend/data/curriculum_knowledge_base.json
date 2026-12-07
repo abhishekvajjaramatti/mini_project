@@ -1,0 +1,112 @@
+[
+  {
+    "id": "chunk-math-01",
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "beginner",
+    "title": "Understanding Fractions: Parts of a Whole",
+    "content": "A fraction represents a part of a whole or a collection. In any fraction written as a/b (such as 3/4), the top number is called the 'Numerator' (which counts how many equal parts we are considering), and the bottom number is called the 'Denominator' (which shows how many equal parts the whole is divided into). For example, if a chapati or roti is cut into 4 equal slices and you eat 3 slices, you have eaten 3/4 of the chapati. The denominator cannot be zero because you cannot divide an object into zero parts.",
+    "key_terms": ["Fraction", "Numerator", "Denominator", "Equal Parts"],
+    "rural_analogy": "Dividing a farm field or a watermelon into equal portions among family members."
+  },
+  {
+    "id": "chunk-math-02",
+    "subject": "Mathematics",
+    "topic": "Fractions",
+    "difficulty": "intermediate",
+    "title": "Adding Fractions with Common and Uncommon Denominators",
+    "content": "To add fractions with the same denominator (like denominators), add the numerators directly and keep the denominator the same: a/c + b/c = (a+b)/c. For example, 2/7 + 3/7 = 5/7. When adding fractions with different denominators (unlike denominators), first find the Least Common Multiple (LCM) of the denominators to create equivalent fractions, convert each fraction so they share the common denominator, and then add the numerators.",
+    "key_terms": ["Equivalent Fractions", "Least Common Multiple", "LCM", "Common Denominator"],
+    "rural_analogy": "Combining milk from two measuring cups of different standard sizes."
+  },
+  {
+    "id": "chunk-math-03",
+    "subject": "Mathematics",
+    "topic": "Geometry",
+    "difficulty": "beginner",
+    "title": "Perimeter of Rectangles and Squares",
+    "content": "Perimeter is the total continuous boundary length around a closed two-dimensional shape. For a rectangle with length (L) and breadth (B), the perimeter is given by the formula: Perimeter = 2 × (Length + Breadth). For a square where all four sides are equal of length 's', Perimeter = 4 × s. Perimeter is always expressed in linear units like meters (m), centimeters (cm), or kilometers (km).",
+    "key_terms": ["Perimeter", "Rectangle", "Square", "Length", "Breadth", "Boundary"],
+    "rural_analogy": "Measuring the total length of barbed wire or fence needed to enclose an agricultural plot."
+  },
+  {
+    "id": "chunk-math-04",
+    "subject": "Mathematics",
+    "topic": "Decimals",
+    "difficulty": "intermediate",
+    "title": "Decimals in Everyday Commerce",
+    "content": "Decimals are fractions whose denominators are powers of ten (10, 100, 1000). A decimal point separates the whole number part from the fractional part. In Indian currency, 1 Rupee equals 100 Paise. Therefore, 50 Paise is represented as ₹0.50, and 75 Paise is ₹0.75. When adding or subtracting decimals, you must align the decimal points vertically before calculating.",
+    "key_terms": ["Decimal Point", "Tenths", "Hundredths", "Currency", "Place Value"],
+    "rural_analogy": "Calculating grain weight on a digital weighing scale at the village mandi."
+  },
+  {
+    "id": "chunk-sci-01",
+    "subject": "General Science",
+    "topic": "Photosynthesis",
+    "difficulty": "beginner",
+    "title": "How Green Plants Make Food: Photosynthesis",
+    "content": "Photosynthesis is the biological process by which autotrophic green plants synthesize glucose using sunlight, chlorophyll, carbon dioxide from the air, and water absorbed from soil by roots. The chemical equation is: 6CO2 + 6H2O + Light Energy -> C6H12O6 (Glucose) + 6O2 (Oxygen). Chlorophyll is the green pigment in plant leaves that captures solar photons. Oxygen is released into the atmosphere through microscopic leaf pores called stomata.",
+    "key_terms": ["Photosynthesis", "Chlorophyll", "Stomata", "Glucose", "Oxygen", "Carbon Dioxide"],
+    "rural_analogy": "Like a village kitchen using firewood, spices, and grains to prepare a wholesome meal for the household."
+  },
+  {
+    "id": "chunk-sci-02",
+    "subject": "General Science",
+    "topic": "Water Cycle",
+    "difficulty": "beginner",
+    "title": "The Natural Water Cycle and Rain Formation",
+    "content": "The water cycle describes the continuous movement of water on, above, and below the surface of the Earth. Solar heat causes liquid water from lakes, rivers, and oceans to evaporate into water vapor (Evaporation). Plants also release water vapor through their leaves (Transpiration). As warm vapor rises into the cooler atmosphere, it condenses into water droplets forming clouds (Condensation). When clouds become heavy, droplets fall back as rain or hail (Precipitation). Rainwater infiltrates the soil replenishing aquifers.",
+    "key_terms": ["Evaporation", "Condensation", "Precipitation", "Transpiration", "Aquifer"],
+    "rural_analogy": "Steam rising from a boiling pot of water condensing into water drops under the pot lid."
+  },
+  {
+    "id": "chunk-sci-03",
+    "subject": "General Science",
+    "topic": "Electricity",
+    "difficulty": "intermediate",
+    "title": "Electric Circuits, Conductors and Insulators",
+    "content": "An electric circuit is a closed conducting loop through which electric current can flow. A functional circuit requires a voltage source (like a battery/cell), conducting wires (usually copper), a load (like an electric bulb), and a switch. Materials that allow electric current to pass through them easily are called Conductors (metals like copper, aluminum, iron, and water). Materials that resist or block the flow of electric current are called Insulators (rubber, plastic, dry wood, and glass).",
+    "key_terms": ["Electric Circuit", "Current", "Conductor", "Insulator", "Switch", "Voltage"],
+    "rural_analogy": "Water flowing smoothly through open pipes versus being stopped by a tight rubber plug."
+  },
+  {
+    "id": "chunk-eng-01",
+    "subject": "English & Communication",
+    "topic": "Parts of Speech",
+    "difficulty": "beginner",
+    "title": "Nouns, Verbs, and Adjectives",
+    "content": "In the English language, words are categorized into eight parts of speech according to their syntactic function. A Noun is the naming word for a person, place, animal, or thing (e.g., Shreya, School, Cow, Book). A Verb is an action word that expresses an occurrence or state of being (e.g., run, write, study, grow). An Adjective is a descriptive word that modifies or provides additional details about a noun (e.g., green field, honest boy, delicious mango).",
+    "key_terms": ["Noun", "Verb", "Adjective", "Grammar", "Syntax"],
+    "rural_analogy": "A bullock cart: the cart is the noun, the moving oxen are the verb, and the painted wheels are the adjective."
+  },
+  {
+    "id": "chunk-eng-02",
+    "subject": "English & Communication",
+    "topic": "Tenses",
+    "difficulty": "intermediate",
+    "title": "Simple Present, Past, and Future Tenses",
+    "content": "Tenses indicate the time of an action. Simple Present Tense expresses habitual actions, daily routines, or universal truths (e.g., 'The sun rises in the east', 'Farmers cultivate crops'). Simple Past Tense expresses completed actions in the past, often marked with '-ed' for regular verbs or irregular forms (e.g., 'Yesterday we visited the library'). Simple Future Tense expresses actions that will happen later, formed using 'will' or 'shall' + base verb (e.g., 'We will plant trees tomorrow').",
+    "key_terms": ["Present Tense", "Past Tense", "Future Tense", "Auxiliary Verbs"],
+    "rural_analogy": "Harvest seasons: what we planted last year (past), what we cultivate today (present), and what we will reap tomorrow (future)."
+  },
+  {
+    "id": "chunk-life-01",
+    "subject": "Life Skills & Values",
+    "topic": "Honesty & Values",
+    "difficulty": "beginner",
+    "title": "The Power of Honesty in Rural Communities",
+    "content": "Honesty is the moral virtue of being truthful, sincere, and free of deceit. In rural communities where people rely closely on mutual trust, honesty forms the bedrock of social relationships. If you find someone else's belonging, returning it immediately demonstrates integrity. Being honest with teachers, parents, and friends makes people trust you, reduces guilt, and builds self-respect and strong moral character.",
+    "key_terms": ["Honesty", "Integrity", "Trust", "Moral Character", "Community"],
+    "rural_analogy": "A sturdy banyan tree whose deep roots keep the community shelter safe in storms."
+  },
+  {
+    "id": "chunk-life-02",
+    "subject": "Life Skills & Values",
+    "topic": "Time Management",
+    "difficulty": "intermediate",
+    "title": "Managing Study Time and Chores Efficiently",
+    "content": "Time management is the disciplined practice of organizing and planning how to divide your time between specific activities. For rural students who often balance household chores or farm duties with schooling, creating a structured daily timetable is vital. Dedicating an uninterrupted hour every morning for revision, prioritizing difficult topics first, and taking short 5-minute breaks increases focus, reduces exam stress, and guarantees academic excellence.",
+    "key_terms": ["Time Management", "Prioritization", "Timetable", "Consistency", "Routine"],
+    "rural_analogy": "Diverting canal water systematically to different crop sections on fixed schedules."
+  }
+]

@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Runtime SQLite database (auto-created by init_db from database/schema.sql & seed.sql)
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment secrets
+.env
+.env.local
+.env.*.local
+
+# Firebase local cache
+.firebase/
+firebase-debug.log
+firestore-debug.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db

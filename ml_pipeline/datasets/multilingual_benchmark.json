@@ -1,0 +1,82 @@
+[
+  {
+    "id": "trans-001",
+    "concept": "Fractions",
+    "source_en": "What is the numerator and denominator in the fraction 3/4?",
+    "translations": {
+      "kn": "3/4 ಭಿನ್ನರಾಶಿಯಲ್ಲಿ ಅಂಶ (Numerator) ಮತ್ತು ಛೇದ (Denominator) ಯಾವುವು?",
+      "hi": "भिन्न 3/4 में अंश (Numerator) और हर (Denominator) कौन से हैं?",
+      "ta": "3/4 பின்னத்தில் தொகுதி (Numerator) மற்றும் பகுதி (Denominator) எவை?",
+      "te": "3/4 భిన్నంలో లవం (Numerator) మరియు హారం (Denominator) ఏవి?"
+    },
+    "preserved_terms": [
+      "Numerator",
+      "Denominator",
+      "3/4"
+    ]
+  },
+  {
+    "id": "trans-002",
+    "concept": "Photosynthesis",
+    "source_en": "Green plants use chlorophyll and sunlight to convert carbon dioxide and water into glucose.",
+    "translations": {
+      "kn": "ಹಸಿರು ಸಸ್ಯಗಳು ಕ್ಲೋರೊಫಿಲ್ (Chlorophyll) ಮತ್ತು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ ಮತ್ತು ನೀರನ್ನು ಗ್ಲುಕೋಸ್ ಆಗಿ ಪರಿವರ್ತಿಸುತ್ತವೆ.",
+      "hi": "हरे पौधे क्लोरोफिल (Chlorophyll) और सूर्य के प्रकाश का उपयोग करके कार्बन डाइऑक्साइड और पानी को ग्लूकोज में परिवर्तित करते हैं।",
+      "ta": "பச்சை தாவரங்கள் குளோரோபில் (Chlorophyll) மற்றும் சூரிய ஒளியைப் பயன்படுத்தி கார்பன் டை ஆக்சைடு மற்றும் தண்ணீரை குளுக்கோஸாக மாற்றுகின்றன.",
+      "te": "ఆకుపచ్చ మొక్కలు క్లోరోఫిల్ (Chlorophyll) మరియు సూర్యరశ్మిని ఉపయోగించి కార్బన్ డయాక్సైడ్ మరియు నీటిని గ్లూకోజ్‌గా మారుస్తాయి."
+    },
+    "preserved_terms": [
+      "Chlorophyll",
+      "Glucose",
+      "Carbon Dioxide"
+    ]
+  },
+  {
+    "id": "trans-003",
+    "concept": "Geometry",
+    "source_en": "The perimeter of a rectangle is calculated as 2 times the sum of its length and breadth.",
+    "translations": {
+      "kn": "ಆಯತದ ಪರಿಧಿಯನ್ನು (Perimeter) ಅದರ ಉದ್ದ ಮತ್ತು ಅಗಲದ ಮೊತ್ತದ 2 ಪಟ್ಟು ಎಂದು ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ.",
+      "hi": "आयत का परिमाप (Perimeter) उसकी लंबाई और चौड़ाई के योग का 2 गुना होता है।",
+      "ta": "செவ்வகத்தின் சுற்றளவு (Perimeter) அதன் நீளம் மற்றும் அகலத்தின் கூட்டுத்தொகையின் 2 மடங்கு ஆகும்.",
+      "te": "దీర్ఘచతురస్రం చుట్టుకొలత (Perimeter) దాని పొడవు మరియు వెడల్పుల మొత్తం యొక్క 2 రెట్లుగా లెక్కించబడుతుంది."
+    },
+    "preserved_terms": [
+      "Perimeter",
+      "Rectangle",
+      "Length",
+      "Breadth"
+    ]
+  },
+  {
+    "id": "trans-004",
+    "concept": "Electricity",
+    "source_en": "Electric current is the rate of flow of electric charges measured in Amperes.",
+    "translations": {
+      "kn": "ವಿದ್ಯುತ್ ಪ್ರವಾಹವು (Electric Current) ಆಂಪಿಯರ್ (Amperes) ಗಳಲ್ಲಿ ಅಳೆಯಲಾಗುವ ವಿದ್ಯುದಾವೇಶಗಳ ಹರಿವಿನ ದರವಾಗಿದೆ.",
+      "hi": "विद्युत प्रवाह (Electric Current) एम्पीयर (Amperes) में मापे जाने वाले विद्युत आवेशों के प्रवाह की दर है।",
+      "ta": "மின்னோட்டம் (Electric Current) என்பது ஆம்பியர்களில் (Amperes) அளவிடப்படும் மின் கட்டணங்களின் ஓட்ட விகிதமாகும்.",
+      "te": "విద్యుత్ ప్రవాహం (Electric Current) అనేది ఆంపియర్లలో (Amperes) కొలవబడే విద్యుత్ ఛార్జీల ప్రవాహ రేటు."
+    },
+    "preserved_terms": [
+      "Electric Current",
+      "Amperes"
+    ]
+  },
+  {
+    "id": "trans-005",
+    "concept": "Values & Time Management",
+    "source_en": "Honesty builds trust among peers, and punctual time management leads to successful learning habits.",
+    "translations": {
+      "kn": "ಪ್ರಾಮಾಣಿಕತೆಯು ಗೆಳೆಯರ ನಡುವೆ ನಂಬಿಕೆಯನ್ನು ಬೆಳೆಸುತ್ತದೆ, ಮತ್ತು ಸಮಯ ನಿರ್ವಹಣೆಯು ಯಶಸ್ವಿ ಕಲಿಕೆಯ ಅಭ್ಯಾಸಗಳಿಗೆ ಕಾರಣವಾಗುತ್ತದೆ.",
+      "hi": "ईमानदारी साथियों के बीच विश्वास पैदा करती है, और समय प्रबंधन सफल सीखने की आदतों की ओर ले जाता है।",
+      "ta": "நேர்மை நண்பர்களிடையே நம்பிக்கையை வளர்க்கிறது, மற்றும் நேர மேலாண்மை வெற்றிகரமான கற்றல் பழக்கங்களுக்கு வழிவகுக்கிறது.",
+      "te": "నిజాయితీ సహచరులలో నమ్మకాన్ని పెంచుతుంది మరియు సమయ నిర్వహణ విజయవంతమైన అభ్యాస అలవాట్లకు దారితీస్తుంది."
+    },
+    "preserved_terms": [
+      "Honesty",
+      "Time Management",
+      "Trust"
+    ]
+  }
+]

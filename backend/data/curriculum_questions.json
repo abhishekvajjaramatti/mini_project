@@ -1,0 +1,336 @@
+[
+  {
+    "id": "q-math-01",
+    "subject_id": "sub-math",
+    "topic": "Fractions",
+    "difficulty_level": "beginner",
+    "question_text": "In the fraction 5/8, what does the number 8 represent?",
+    "options": [
+      "The number of parts taken",
+      "The total number of equal parts the whole is divided into (Denominator)",
+      "The numerator of the fraction",
+      "The sum of all fractions"
+    ],
+    "correct_option_index": 1,
+    "hint": "Remember: The bottom number shows the total equal divisions of the whole.",
+    "explanation": "In 5/8, 5 is the Numerator (parts selected) and 8 is the Denominator (total equal parts into which the whole object is divided).",
+    "translations": {
+      "kn": {
+        "question_text": "5/8 ಭಿನ್ನರಾಶಿಯಲ್ಲಿ 8 ಎಂಬ ಸಂಖ್ಯೆಯು ಏನನ್ನು ಸೂಚಿಸುತ್ತದೆ?",
+        "options": [
+          "ತೆಗೆದುಕೊಂಡ ಭಾಗಗಳ ಸಂಖ್ಯೆ",
+          "ಒಟ್ಟು ಸಮಾನ ಭಾಗಗಳ ಸಂಖ್ಯೆ (ಛೇದ - Denominator)",
+          "ಭಿನ್ನರಾಶಿಯ ಅಂಶ (Numerator)",
+          "ಎಲ್ಲಾ ಭಿನ್ನರಾಶಿಗಳ ಮೊತ್ತ"
+        ],
+        "hint": "ನೆನಪಿಡಿ: ಕೆಳಗಿನ ಸಂಖ್ಯೆಯು ವಸ್ತುವನ್ನು ವಿಭಜಿಸಿದ ಒಟ್ಟು ಸಮಾನ ಭಾಗಗಳನ್ನು ತೋರಿಸುತ್ತದೆ.",
+        "explanation": "5/8 ರಲ್ಲಿ, 5 ಅಂಶ (Numerator) ಮತ್ತು 8 ಛೇದ (Denominator - ಒಟ್ಟು ಸಮಾನ ಭಾಗಗಳು)."
+      },
+      "hi": {
+        "question_text": "भिन्न 5/8 में संख्या 8 क्या दर्शाती है?",
+        "options": [
+          "लिए गए भागों की संख्या",
+          "कुल बराबर भागों की संख्या (हर - Denominator)",
+          "भिन्न का अंश (Numerator)",
+          "सभी भिन्नों का योग"
+        ],
+        "hint": "याद रखें: नीचे की संख्या दर्शाती है कि वस्तु को कितने बराबर भागों में बांटा गया है।",
+        "explanation": "5/8 में, 5 अंश (Numerator) है और 8 हर (Denominator) है जो कुल बराबर भागों को दर्शाता है।"
+      },
+      "ta": {
+        "question_text": "5/8 பின்னத்தில் எண் 8 எதைக் குறிக்கிறது?",
+        "options": [
+          "எடுக்கப்பட்ட பகுதிகளின் எண்ணிக்கை",
+          "மொத்த சம பாகங்களின் எண்ணிக்கை (பகுதி - Denominator)",
+          "பின்னத்தின் தொகுதி (Numerator)",
+          "அனைத்து பின்னங்களின் கூட்டுத்தொகை"
+        ],
+        "hint": "நினைவில் கொள்க: கீழ் உள்ள எண் முழுமை எத்தனை சம பாகங்களாகப் பிரிக்கப்பட்டுள்ளது என்பதைக் குறிக்கும்.",
+        "explanation": "5/8 இல், 5 என்பது தொகுதி மற்றும் 8 என்பது பகுதி (Denominator)."
+      },
+      "te": {
+        "question_text": "5/8 భిన్నంలో 8 సంఖ్య దేనిని సూచిస్తుంది?",
+        "options": [
+          "తీసుకున్న భాగాల సంఖ్య",
+          "మొత్తం సమాన భాగాల సంఖ్య (హారం - Denominator)",
+          "భిన్నం యొక్క లవం (Numerator)",
+          "అన్ని భిన్నాల మొత్తం"
+        ],
+        "hint": "గుర్తుంచుకోండి: క్రింది సంఖ్య మొత్తం వస్తువును ఎన్ని సమాన భాగాలుగా విభజించారో సూచిస్తుంది.",
+        "explanation": "5/8 లో, 5 లవం మరియు 8 హారం (Denominator)."
+      }
+    }
+  },
+  {
+    "id": "q-math-02",
+    "subject_id": "sub-math",
+    "topic": "Fractions",
+    "difficulty_level": "intermediate",
+    "question_text": "What is the result of adding 3/10 and 4/10?",
+    "options": [
+      "7/20",
+      "7/10",
+      "12/100",
+      "1/10"
+    ],
+    "correct_option_index": 1,
+    "hint": "Since denominators are identical (10), simply add the numerators 3 + 4.",
+    "explanation": "With like denominators: 3/10 + 4/10 = (3 + 4)/10 = 7/10.",
+    "translations": {
+      "kn": {
+        "question_text": "3/10 ಮತ್ತು 4/10 ಅನ್ನು ಕೂಡಿಸಿದಾಗ ಬರುವ ಮೊತ್ತ ಎಷ್ಟು?",
+        "options": ["7/20", "7/10", "12/100", "1/10"],
+        "hint": "ಛೇದಗಳು ಒಂದೇ ಆಗಿರುವುದರಿಂದ (10), ಅಂಶಗಳನ್ನು ಮಾತ್ರ ಕೂಡಿ (3 + 4).",
+        "explanation": "ಸಮಾನ ಛೇದಗಳಿರುವಾಗ: 3/10 + 4/10 = 7/10."
+      },
+      "hi": {
+        "question_text": "3/10 और 4/10 को जोड़ने पर क्या परिणाम मिलता है?",
+        "options": ["7/20", "7/10", "12/100", "1/10"],
+        "hint": "चूंकि हर समान (10) हैं, बस अंशों 3 + 4 को जोड़ें।",
+        "explanation": "समान हर होने पर: 3/10 + 4/10 = (3 + 4)/10 = 7/10."
+      },
+      "ta": {
+        "question_text": "3/10 மற்றும் 4/10 ஐக் கூட்டினால் என்ன கிடைக்கும்?",
+        "options": ["7/20", "7/10", "12/100", "1/10"],
+        "hint": "பகுதிகள் சமமாக (10) இருப்பதால், தொகுதிகளை மட்டும் கூட்டவும்: 3 + 4.",
+        "explanation": "3/10 + 4/10 = 7/10."
+      },
+      "te": {
+        "question_text": "3/10 మరియు 4/10 లను కూడితే వచ్చే ఫలితం ఏమిటి?",
+        "options": ["7/20", "7/10", "12/100", "1/10"],
+        "hint": "హారాలు సమానంగా (10) ఉన్నందున, లవాలను మాత్రమే కలపండి: 3 + 4.",
+        "explanation": "3/10 + 4/10 = 7/10."
+      }
+    }
+  },
+  {
+    "id": "q-math-03",
+    "subject_id": "sub-math",
+    "topic": "Geometry",
+    "difficulty_level": "beginner",
+    "question_text": "A rectangular school playground has length 50 meters and breadth 30 meters. What is its Perimeter?",
+    "options": [
+      "1500 meters",
+      "160 meters",
+      "80 meters",
+      "320 meters"
+    ],
+    "correct_option_index": 1,
+    "hint": "Formula: Perimeter = 2 × (Length + Breadth). Add length and breadth first, then multiply by 2.",
+    "explanation": "Perimeter = 2 × (50 + 30) = 2 × 80 = 160 meters.",
+    "translations": {
+      "kn": {
+        "question_text": "ಶಾಲೆಯ ಆಯತಾಕಾರದ ಮೈದಾನದ ಉದ್ದ 50 ಮೀಟರ್ ಮತ್ತು ಅಗಲ 30 ಮೀಟರ್ ಇದೆ. ಅದರ ಪರಿಧಿ (Perimeter) ಎಷ್ಟು?",
+        "options": ["1500 ಮೀಟರ್", "160 ಮೀಟರ್", "80 ಮೀಟರ್", "320 ಮೀಟರ್"],
+        "hint": "ಸೂತ್ರ: ಪರಿಧಿ = 2 × (ಉದ್ದ + ಅಗಲ). 50 + 30 ಕೂಡಿ ನಂತರ 2 ರಿಂದ ಗುಣಿಸಿ.",
+        "explanation": "ಪರಿಧಿ = 2 × (50 + 30) = 2 × 80 = 160 ಮೀಟರ್."
+      },
+      "hi": {
+        "question_text": "एक स्कूल के आयताकार मैदान की लंबाई 50 मीटर और चौड़ाई 30 मीटर है। इसका परिमाप (Perimeter) क्या होगा?",
+        "options": ["1500 मीटर", "160 मीटर", "80 मीटर", "320 मीटर"],
+        "hint": "सूत्र: परिमाप = 2 × (लंबाई + चौड़ाई)। पहले जोड़ें फिर 2 से गुणा करें।",
+        "explanation": "परिमाप = 2 × (50 + 30) = 2 × 80 = 160 मीटर।"
+      },
+      "ta": {
+        "question_text": "ஒரு செவ்வக வடிவ பள்ளி மைதானத்தின் நீளம் 50 மீ மற்றும் அகலம் 30 மீ. அதன் சுற்றளவு என்ன?",
+        "options": ["1500 மீட்டர்", "160 மீட்டர்", "80 மீட்டர்", "320 மீட்டர்"],
+        "hint": "சூத்திரம்: சுற்றளவு = 2 × (நீளம் + அகலம்).",
+        "explanation": "சுற்றளவு = 2 × (50 + 30) = 160 மீட்டர்."
+      },
+      "te": {
+        "question_text": "ఒక పాఠశాల దీర్ఘచతురస్రాకార మైదానం పొడవు 50 మీటర్లు మరియు వెడల్పు 30 మీటర్లు. దాని చుట్టుకొలత ఎంత?",
+        "options": ["1500 మీటర్లు", "160 మీటర్లు", "80 మీటర్లు", "320 మీటర్లు"],
+        "hint": "సూత్రం: చుట్టుకొలత = 2 × (పొడవు + వెడల్పు).",
+        "explanation": "చుట్టుకొలత = 2 × (50 + 30) = 160 మీటర్లు."
+      }
+    }
+  },
+  {
+    "id": "q-sci-01",
+    "subject_id": "sub-sci",
+    "topic": "Photosynthesis",
+    "difficulty_level": "beginner",
+    "question_text": "Which gas is absorbed by plant leaves from the atmosphere during photosynthesis?",
+    "options": [
+      "Oxygen",
+      "Carbon Dioxide (CO2)",
+      "Nitrogen",
+      "Hydrogen"
+    ],
+    "correct_option_index": 1,
+    "hint": "Plants take in the gas that humans exhale, and release oxygen in return.",
+    "explanation": "During photosynthesis, leaves absorb Carbon Dioxide (CO2) from the atmosphere through stomata and release Oxygen.",
+    "translations": {
+      "kn": {
+        "question_text": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆಯ (Photosynthesis) ಸಮಯದಲ್ಲಿ ಸಸ್ಯಗಳ ಎಲೆಗಳು ವಾತಾವರಣದಿಂದ ಯಾವ ಅನಿಲವನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತವೆ?",
+        "options": ["ಆಮ್ಲಜನಕ (Oxygen)", "ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ (CO2)", "ಸಾರಜನಕ (Nitrogen)", "ಜಲಜನಕ (Hydrogen)"],
+        "hint": "ಮಾನವರು ಹೊರಹಾಕುವ ಅನಿಲವನ್ನು ಸಸ್ಯಗಳು ಹೀರಿಕೊಂಡು ಆಮ್ಲಜನಕವನ್ನು ನೀಡುತ್ತವೆ.",
+        "explanation": "ಸಸ್ಯಗಳು ಪತ್ರರಂಧ್ರಗಳ ಮೂಲಕ ಇಂಗಾಲದ ಡೈಆಕ್ಸೈಡ್ (CO2) ಅನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತವೆ."
+      },
+      "hi": {
+        "question_text": "प्रकाश संश्लेषण (Photosynthesis) के दौरान पौधों की पत्तियां वायुमंडल से कौन सी गैस अवशोषित करती हैं?",
+        "options": ["ऑक्सीजन", "कार्बन डाइऑक्साइड (CO2)", "नाइट्रोजन", "हाइड्रोजन"],
+        "hint": "पौधे वह गैस लेते हैं जो मनुष्य सांस छोड़ते समय निकालते हैं।",
+        "explanation": "प्रकाश संश्लेषण में पत्तियां कार्बन डाइऑक्साइड (CO2) ग्रहण करती हैं और ऑक्सीजन छोड़ती हैं।"
+      },
+      "ta": {
+        "question_text": "ஒளிச்சேர்க்கையின் போது தாவர இலைகள் வளிமண்டலத்திலிருந்து எந்த வாயுவை உறிஞ்சுகின்றன?",
+        "options": ["ஆக்சிஜன்", "கார்பன் டை ஆக்சைடு (CO2)", "நைட்ரஜன்", "ஹைட்ரஜன்"],
+        "hint": "மனிதர்கள் வெளிவிடும் வாயுவை தாவரங்கள் உறிஞ்சி ஆக்சிஜனை வெளியிடுகின்றன.",
+        "explanation": "தாவரங்கள் கார்பன் டை ஆக்சைடை (CO2) உறிஞ்சுகின்றன."
+      },
+      "te": {
+        "question_text": "కిరణజన్య సంయోగక్రియ (Photosynthesis) సమయంలో మొక్కల ఆకులు వాతావరణం నుండి ఏ వాయువును గ్రహిస్తాయి?",
+        "options": ["ఆక్సిజన్", "కార్బన్ డయాక్సైడ్ (CO2)", "నైట్రోజన్", "హైడ్రోజన్"],
+        "hint": "మనుషులు విడిచే వాయువును మొక్కలు గ్రహించి ఆక్సిజన్‌ను విడుదల చేస్తాయి.",
+        "explanation": "మొక్కలు కార్బన్ డయాక్సైడ్ (CO2) ను గ్రహిస్తాయి."
+      }
+    }
+  },
+  {
+    "id": "q-sci-02",
+    "subject_id": "sub-sci",
+    "topic": "Electricity",
+    "difficulty_level": "intermediate",
+    "question_text": "Which of the following materials is a good conductor of electricity?",
+    "options": [
+      "Dry Plastic Ruler",
+      "Copper Wire",
+      "Rubber Eraser",
+      "Dry Wooden Stick"
+    ],
+    "correct_option_index": 1,
+    "hint": "Think about what material is used inside electrical cables at home and school.",
+    "explanation": "Copper is a metal with free electrons that allows electric current to flow easily, making it an excellent electrical conductor.",
+    "translations": {
+      "kn": {
+        "question_text": "ಕೆಳಗಿನವುಗಳಲ್ಲಿ ಯಾವುದು ವಿದ್ಯುತ್‌ನ ಉತ್ತಮ ವಾಹಕವಾಗಿದೆ (Good Conductor)?",
+        "options": ["ಒಣ ಪ್ಲಾಸ್ಟಿಕ್ ಅಳತೆಪಟ್ಟಿ", "ತಾಮ್ರದ ತಂತಿ (Copper Wire)", "ರಬ್ಬರ್", "ಒಣ ಮರದ ತುಂಡು"],
+        "hint": "ಮನೆ ಮತ್ತು ಶಾಲೆಯಲ್ಲಿ ವಿದ್ಯುತ್ ತಂತಿಗಳ ಒಳಗೆ ಯಾವ ವಸ್ತುವನ್ನು ಬಳಸಲಾಗುತ್ತದೆ ಎಂದು ಯೋಚಿಸಿ.",
+        "explanation": "ತಾಮ್ರವು ಉತ್ತಮ ವಿದ್ಯುತ್ ವಾಹಕವಾಗಿದೆ (Conductor)."
+      },
+      "hi": {
+        "question_text": "निम्नलिखित में से कौन सा पदार्थ विद्युत का अच्छा चालक (Good Conductor) है?",
+        "options": ["सूखा प्लास्टिक स्केल", "तांबे का तार (Copper Wire)", "रबर इरेज़र", "सूखी लकड़ी की छड़ी"],
+        "hint": "सोचें कि बिजली के तारों के अंदर कौन सी धातु का उपयोग किया जाता है।",
+        "explanation": "तांबा (Copper) एक उत्कृष्ट विद्युत चालक है।"
+      },
+      "ta": {
+        "question_text": "பின்வருவனவற்றில் எது மின்சாரத்தை நன்கு கடத்தும் (Good Conductor)?",
+        "options": ["பிளாஸ்டிக் அளவுகோல்", "செப்பு கம்பி (Copper Wire)", "ரப்பர் அழிப்பான்", "மரக் குச்சி"],
+        "hint": "மின் கம்பிகளின் உள்ளே எந்த உலோகம் பயன்படுத்தப்படுகிறது என்று சிந்தியுங்கள்.",
+        "explanation": "செப்பு (Copper) மின்சாரத்தை நன்கு கடத்தும் ஒரு கடத்தி ஆகும்."
+      },
+      "te": {
+        "question_text": "కింది వాటిలో ఏది విద్యుత్ ఉత్తమ వాహకం (Good Conductor)?",
+        "options": ["ప్లాస్టిక్ స్కేలు", "రాగి తీగ (Copper Wire)", "రబ్బరు ఎరేజర్", "ఎండిన చెక్క ముక్క"],
+        "hint": "ఇళ్లలో విద్యుత్ వైర్ల లోపల ఏ లోహాన్ని ఉపయోగిస్తారో ఆలోచించండి.",
+        "explanation": "రాగి (Copper) ఉత్తమ విద్యుత్ వాహకం."
+      }
+    }
+  },
+  {
+    "id": "q-eng-01",
+    "subject_id": "sub-eng",
+    "topic": "Parts of Speech",
+    "difficulty_level": "beginner",
+    "question_text": "Identify the Verb in the sentence: 'The farmer plows the fertile field every morning.'",
+    "options": [
+      "farmer",
+      "plows",
+      "fertile",
+      "morning"
+    ],
+    "correct_option_index": 1,
+    "hint": "A verb describes an action or work being done.",
+    "explanation": "'Plows' is the action being performed by the subject (the farmer), so it is the verb.",
+    "translations": {
+      "kn": {
+        "question_text": "'The farmer plows the fertile field every morning' ಈ ವಾಕ್ಯದಲ್ಲಿ ಕ್ರಿಯಾಪದವನ್ನು (Verb) ಗುರುತಿಸಿ:",
+        "options": ["farmer (ರೈತ)", "plows (ಉಳುಮೆ ಮಾಡುತ್ತಾನೆ)", "fertile (ಫಲವತ್ತಾದ)", "morning (ಬೆಳಗ್ಗೆ)"],
+        "hint": "ಕ್ರಿಯಾಪದವು ನಡೆಯುತ್ತಿರುವ ಕೆಲಸ ಅಥವಾ ಕ್ರಿಯೆಯನ್ನು ವಿವರಿಸುತ್ತದೆ.",
+        "explanation": "'plows' (ಉಳುಮೆ ಮಾಡುವುದು) ಕ್ರಿಯಾಪದವಾಗಿದೆ (Verb)."
+      },
+      "hi": {
+        "question_text": "वाक्य में क्रिया (Verb) पहचानें: 'The farmer plows the fertile field every morning.'",
+        "options": ["farmer", "plows", "fertile", "morning"],
+        "hint": "क्रिया किसी कार्य या काम के होने को दर्शाती है।",
+        "explanation": "'plows' (हल चलाना) क्रिया (Verb) है।"
+      },
+      "ta": {
+        "question_text": "'The farmer plows the fertile field every morning' என்ற வாக்கியத்தில் வினைச்சொல்லை (Verb) அடையாளம் காணவும்:",
+        "options": ["farmer", "plows", "fertile", "morning"],
+        "hint": "வினைச்சொல் என்பது செய்யப்படும் செயலைக் குறிக்கும் சொல்.",
+        "explanation": "'plows' (உழுகிறான்) என்பது ஒரு வினைச்சொல் (Verb)."
+      },
+      "te": {
+        "question_text": "'The farmer plows the fertile field every morning' వాక్యంలో క్రియ (Verb) ను గుర్తించండి:",
+        "options": ["farmer", "plows", "fertile", "morning"],
+        "hint": "క్రియ అనేది జరుగుతున్న పనిని లేదా చర్యను తెలియజేస్తుంది.",
+        "explanation": "'plows' (దున్నుతాడు) అనేది క్రియ (Verb)."
+      }
+    }
+  },
+  {
+    "id": "q-life-01",
+    "subject_id": "sub-life",
+    "topic": "Honesty & Values",
+    "difficulty_level": "beginner",
+    "question_text": "While walking home from school, you find a pencil box dropped by your classmate. What is the most honest action?",
+    "options": [
+      "Hide it in your school bag and keep it for yourself",
+      "Hand it over to your teacher or return it to your classmate",
+      "Leave it on the road so someone else takes it",
+      "Trade it with another friend"
+    ],
+    "correct_option_index": 1,
+    "hint": "Honesty means treating other people's belongings with respect and returning what is not yours.",
+    "explanation": "Returning lost items to their rightful owner or giving them to a teacher demonstrates honesty and builds community trust.",
+    "translations": {
+      "kn": {
+        "question_text": "ಶಾಲೆಯಿಂದ ಮನೆಗೆ ಹೋಗುವಾಗ ನಿಮ್ಮ ಸಹಪಾಠಿಯ ಪೆನ್ಸಿಲ್ ಬಾಕ್ಸ್ ರಸ್ತೆಯಲ್ಲಿ ಬಿದ್ದಿರುವುದು ಸಿಕ್ಕರೆ, ನೀವು ಮಾಡಬೇಕಾದ ಅತ್ಯಂತ ಪ್ರಾಮಾಣಿಕ ಕೆಲಸ ಯಾವುದು?",
+        "options": [
+          "ನಿಮ್ಮ ಬ್ಯಾಗಿನಲ್ಲಿ ಬಚ್ಚಿಟ್ಟುಕೊಂಡು ನೀವೇ ಇಟ್ಟುಕೊಳ್ಳುವುದು",
+          "ಅದನ್ನು ಶಿಕ್ಷಕರಿಗೆ ನೀಡುವುದು ಅಥವಾ ಸಹಪಾಠಿಗೆ ಹಿಂದಿರುಗಿಸುವುದು",
+          "ಯಾರಾದರೂ ತೆಗೆದುಕೊಂಡು ಹೋಗಲಿ ಎಂದು ರಸ್ತೆಯಲ್ಲೇ ಬಿಡುವುದು",
+          "ಬೇರೊಬ್ಬ ಸ್ನೇಹಿತನೊಂದಿಗೆ ವಿನಿಮಯ ಮಾಡಿಕೊಳ್ಳುವುದು"
+        ],
+        "hint": "ಪ್ರಾಮಾಣಿಕತೆ ಎಂದರೆ ಇನ್ನೊಬ್ಬರ ವಸ್ತುವನ್ನು ಗೌರವಿಸಿ ಅವರಿಗೆ ಮರಳಿಸುವುದು.",
+        "explanation": "ಕಳೆದುಹೋದ ವಸ್ತುವನ್ನು ಅದರ ಮಾಲೀಕರಿಗೆ ಅಥವಾ ಶಿಕ್ಷಕರಿಗೆ ಮರಳಿಸುವುದು ಪ್ರಾಮಾಣಿಕತೆಯ ಲಕ್ಷಣ."
+      },
+      "hi": {
+        "question_text": "स्कूल से घर जाते समय आपको सहपाठी का गिरा हुआ पेंसिल बॉक्स मिलता है। सबसे ईमानदारी भरा कदम क्या होगा?",
+        "options": [
+          "अपने बैग में छुपाकर खुद रख लेना",
+          "उसे शिक्षक को सौंपना या सहपाठी को वापस करना",
+          "रास्ते पर ही छोड़ देना",
+          "किसी अन्य दोस्त के साथ बदल लेना"
+        ],
+        "hint": "ईमानदारी का अर्थ है दूसरों की वस्तु को लौटाना।",
+        "explanation": "वस्तु को उसके मालिक या शिक्षक को वापस देना ईमानदारी और सम्मान दर्शाता है।"
+      },
+      "ta": {
+        "question_text": "பள்ளியிலிருந்து வீட்டிற்குச் செல்லும்போது உங்கள் வகுப்புத் தோழரின் பென்சில் பெட்டி கீழே கிடப்பதைக் கண்டால், நீங்கள் செய்ய வேண்டிய மிக நேர்மையான செயல் என்ன?",
+        "options": [
+          "உங்கள் பையில் மறைத்து வைத்துக்கொள்வது",
+          "அதை ஆசிரியரிடம் ஒப்படைப்பது அல்லது வகுப்புத் தோழரிடம் திருப்பித் தருவது",
+          "சாலையிலேயே விட்டுச் செல்வது",
+          "வேறொரு நண்பரிடம் மாற்றிக் கொள்வது"
+        ],
+        "hint": "நேர்மை என்பது மற்றவர்களின் பொருளை உரியவரிடம் திருப்பித் தருவதாகும்.",
+        "explanation": "பொருளை உரியவரிடம் அல்லது ஆசிரியரிடம் ஒப்படைப்பதே நேர்மை."
+      },
+      "te": {
+        "question_text": "పాఠశాల నుండి ఇంటికి వెళ్లేటప్పుడు మీ క్లాస్‌మేట్ పెన్సిల్ బాక్స్ కింద పడి ఉండటం చూస్తే, అత్యంత నిజాయితీ గల చర్య ఏది?",
+        "options": [
+          "మీ బ్యాగ్‌లో దాచుకోవడం",
+          "దానిని ఉపాధ్యాయునికి లేదా మీ క్లాస్‌మేట్‌కు తిరిగి ఇవ్వడం",
+          "ఎవరైనా తీసుకుంటారని రోడ్డుపైనే వదిలేయడం",
+          "మరొక స్నేహితుడితో మార్చుకోవడం"
+        ],
+        "hint": "నిజాయితీ అంటే ఇతరుల వస్తువులను గౌరవించి తిరిగి ఇవ్వడం.",
+        "explanation": "వస్తువును యజమానికి లేదా ఉపాధ్యాయునికి తిరిగి ఇవ్వడం నిజాయితీకి నిదర్శనం."
+      }
+    }
+  }
+]

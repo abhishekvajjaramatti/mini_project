@@ -1,0 +1,138 @@
+{
+  "languages": {
+    "en": "English",
+    "kn": "ಕನ್ನಡ (Kannada)",
+    "hi": "हिन्दी (Hindi)",
+    "ta": "தமிழ் (Tamil)",
+    "te": "తెలుగు (Telugu)"
+  },
+  "ui_strings": {
+    "app_title": {
+      "en": "RuralEdu: AI Gamified Platform",
+      "kn": "ರೂರಲ್ಎಡು: ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಕಲಿಕಾ ವೇದಿಕೆ",
+      "hi": "रूरलएडू: एआई गेमिफाइड शिक्षण मंच",
+      "ta": "ரூரல்எடு: AI விளையாட்டு வழி கற்றல் தளம்",
+      "te": "రూరల్ఎడూ: AI గేమిఫైడ్ లెర్నింగ్ ప్లాట్‌ఫారమ్"
+    },
+    "tagline": {
+      "en": "Empowering Rural Minds through Adaptive AI, Multilingual Tutoring and Offline Access",
+      "kn": "ಅಡಾಪ್ಟಿವ್ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ, ಬಹುಭಾಷಾ ಬೋಧನೆ ಮತ್ತು ಆಫ್‌ಲೈನ್ ಕಲಿಕೆಯ ಮೂಲಕ ಗ್ರಾಮೀಣ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸಶಕ್ತೀಕರಣ",
+      "hi": "अनुकूली एआई, बहुभाषी शिक्षण और ऑफलाइन पहुंच के साथ ग्रामीण शिक्षा का सशक्तिकरण",
+      "ta": "தகவமைப்பு AI, பன்மொழி கற்பித்தல் மற்றும் ஆஃப்லைன் அணுகல் மூலம் கிராமப்புற மாணவர் முன்னேற்றம்",
+      "te": "అడాప్టివ్ AI, బహుభాషా ట్యూటరింగ్ మరియు ఆఫ్‌లైన్ ద్వారా గ్రామీణ విద్యార్థుల సాధికారత"
+    },
+    "xp_points": {
+      "en": "XP Points",
+      "kn": "ಅನುಭವ ಅಂಕಗಳು (XP)",
+      "hi": "अनुभव अंक (XP)",
+      "ta": "அனுபவ புள்ளிகள் (XP)",
+      "te": "అనుభవ పాయింట్లు (XP)"
+    },
+    "streak": {
+      "en": "Day Streak",
+      "kn": "ದೈನಂದಿನ ಕಲಿಕಾ ಸರಣಿ (Streak)",
+      "hi": "सीखने का सिलसिला (Streak)",
+      "ta": "தினசரி கற்றல் தொடர் (Streak)",
+      "te": "రోజువారీ లెర్నింగ్ స్ట్రీక్ (Streak)"
+    },
+    "level": {
+      "en": "Level",
+      "kn": "ಹಂತ (Level)",
+      "hi": "स्तर (Level)",
+      "ta": "நிலை (Level)",
+      "te": "స్థాయి (Level)"
+    },
+    "start_quiz": {
+      "en": "Start Quiz",
+      "kn": "ಪ್ರಶ್ನೋತ್ತರ ಪ್ರಾರಂಭಿಸಿ",
+      "hi": "प्रश्नोत्तरी शुरू करें",
+      "ta": "வினாடி வினாவைத் தொடங்குங்கள்",
+      "te": "క్విజ్ ప్రారంభించండి"
+    },
+    "ai_tutor": {
+      "en": "AI Socratic Tutor",
+      "kn": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಮಾರ್ಗದರ್ಶಿ (AI Tutor)",
+      "hi": "एआई सुकराती शिक्षक (AI Tutor)",
+      "ta": "AI ஆசிரிய வழிகாட்டி (AI Tutor)",
+      "te": "AI సాక్రటీస్ ట్యూటర్ (AI Tutor)"
+    },
+    "offline_ready": {
+      "en": "Offline Mode Available",
+      "kn": "ಆಫ್‌ಲೈನ್ ಮೋಡ್ ಲಭ್ಯವಿದೆ",
+      "hi": "ऑफलाइन मोड उपलब्ध है",
+      "ta": "ஆஃப்லைன் முறை கிடைக்கிறது",
+      "te": "ఆఫ్‌లైన్ మోడ్ అందుబాటులో ఉంది"
+    },
+    "sync_now": {
+      "en": "Sync Offline Progress",
+      "kn": "ಆಫ್‌ಲೈನ್ ಪ್ರಗತಿ ಸಿಂಕ್ ಮಾಡಿ",
+      "hi": "ऑफलाइन प्रगति सिंक करें",
+      "ta": "ஆஃப்லைன் முன்னேற்றத்தை ஒத்திசைக்கவும்",
+      "te": "ఆఫ్‌లైన్ పురోగతిని సింక్ చేయండి"
+    },
+    "teacher_dashboard": {
+      "en": "Teacher Dashboard",
+      "kn": "ಶಿಕ್ಷಕರ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
+      "hi": "शिक्षक डैशबोर्ड",
+      "ta": "ஆசிரியர் கட்டுப்பாட்டு பலகை",
+      "te": "ఉపాధ్యాయుల డాష్‌బోర్డ్"
+    }
+  },
+  "technical_glossary": [
+    {
+      "term_en": "Numerator",
+      "category": "Math",
+      "translations": {
+        "kn": "ಅಂಶ (Numerator)",
+        "hi": "अंश (Numerator)",
+        "ta": "தொகுதி (Numerator)",
+        "te": "లవం (Numerator)"
+      },
+      "definition": "The top number in a fraction showing parts chosen."
+    },
+    {
+      "term_en": "Denominator",
+      "category": "Math",
+      "translations": {
+        "kn": "ಛೇದ (Denominator)",
+        "hi": "हर (Denominator)",
+        "ta": "பகுதி (Denominator)",
+        "te": "హారం (Denominator)"
+      },
+      "definition": "The bottom number in a fraction showing total equal divisions."
+    },
+    {
+      "term_en": "Photosynthesis",
+      "category": "Science",
+      "translations": {
+        "kn": "ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ (Photosynthesis)",
+        "hi": "प्रकाश संश्लेषण (Photosynthesis)",
+        "ta": "ஒளிச்சேர்க்கை (Photosynthesis)",
+        "te": "కిరణజన్య సంయోగక్రియ (Photosynthesis)"
+      },
+      "definition": "Process by which plants turn light and CO2 into glucose."
+    },
+    {
+      "term_en": "Perimeter",
+      "category": "Math",
+      "translations": {
+        "kn": "ಪರಿಧಿ (Perimeter)",
+        "hi": "परिमाप (Perimeter)",
+        "ta": "சுற்றளவு (Perimeter)",
+        "te": "చుట్టుకొలత (Perimeter)"
+      },
+      "definition": "Total boundary length surrounding a 2D shape."
+    },
+    {
+      "term_en": "Conductor",
+      "category": "Science",
+      "translations": {
+        "kn": "ವಾಹಕ (Conductor)",
+        "hi": "चालक (Conductor)",
+        "ta": "கடத்தி (Conductor)",
+        "te": "వాహకం (Conductor)"
+      },
+      "definition": "A material allowing electric current to flow freely."
+    }
+  ]
+}

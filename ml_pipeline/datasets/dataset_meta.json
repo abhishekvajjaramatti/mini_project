@@ -1,0 +1,11 @@
+{
+  "total_interactions": 15750,
+  "total_students": 450,
+  "train_students": 315,
+  "val_students": 67,
+  "test_students": 68,
+  "topics_count": 14,
+  "train_rows": 11025,
+  "val_rows": 2345,
+  "test_rows": 2380
+}

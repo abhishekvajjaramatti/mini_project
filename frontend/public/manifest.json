@@ -1,0 +1,16 @@
+{
+  "name": "RuralEdu: AI Gamified Platform",
+  "short_name": "RuralEdu",
+  "description": "Adaptive AI-powered gamified learning platform for rural education with multilingual and offline support",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0f18",
+  "theme_color": "#8b5cf6",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ]
+}
